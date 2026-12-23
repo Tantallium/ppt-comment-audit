@@ -6,7 +6,7 @@ Windows 本地演示文件检查与修复工具，可定位传统批注作者编
 
 **当前版本：v1.7 · 扫描优化版**
 
-[下载 Windows 64 位便携版](https://github.com/Tantallium/ppt-comment-audit/releases/tag/v1.7) · [使用说明](使用说明.md) · [MIT 许可证](LICENSE)
+[下载 Windows 64 位便携版](https://github.com/Tantallium/ppt-comment-audit/releases/tag/v1.7) · [使用说明](使用说明.md) · [MITNC-1.0 许可证](LICENSE)
 
 ## 使用
 
@@ -59,4 +59,4 @@ python -m venv .venv
 
 ## 许可
 
-本项目采用 [MIT 许可证](LICENSE)，版权所有者 Andyzz。第三方组件许可证见[第三方声明](THIRD_PARTY_NOTICES.md)。界面设计参考 [Google Material Design 3](https://m3.material.io/)。
+本仓库中由项目方持有版权或获准重新授权的内容采用 [MITNC-1.0（MIT + No Claude）](LICENSE)，版权所有者 Andyzz。第三方组件许可证见[第三方声明](THIRD_PARTY_NOTICES.md)。界面设计参考 [Google Material Design 3](https://m3.material.io/)。
